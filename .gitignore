@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.vercel/
+*.log
+.env*
+# Phase 1 audit, originals and local QA tooling stay on this machine only
+docs/
+scripts/
+design-backups/
+public/__qa/
